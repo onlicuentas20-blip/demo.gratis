@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Gratis - App TV Digital</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fb;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    h1, h2 {
+      color: #003366;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .form-container {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      margin-bottom: 40px;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    button {
+      background: #25d366;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #1ebd5a;
+    }
+    .step {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+    .step h3 {
+      color: #5b8cff;
+      margin-bottom: 10px;
+    }
+    ol {
+      padding-left: 20px;
+    }
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .price {
+      font-size: 1.4rem;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .discount {
+      color: #ff5a5f;
+      font-size: 0.9rem;
+    }
+    a {
+      color: #0056d6;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Formulario -->
+    <div class="form-container">
+      <h1>📲 Solicita tu Demo Gratis</h1>
+      <form id="demoForm">
+        <input type="text" id="name" placeholder="Tu nombre" required>
+        <select id="device" required>
+          <option value="">Selecciona tu dispositivo</option>
+          <option>Smart TV</option>
+          <option>TV Box</option>
+          <option>Celular</option>
+          <option>Tablet</option>
+        </select>
+        <button type="submit">Enviar solicitud</button>
+      </form>
+      <p style="text-align:center; font-size:0.9rem; color:#555;">
+        Se abrirá WhatsApp con tu pedido de demo gratis de 6 horas.
+      </p>
+    </div>
+
+    <!-- Instalación -->
+    <h2>📋 Cómo instalar App TV Digital</h2>
+
+    <div class="step">
+      <h3>1️⃣ Instalación en Smart TV (Android TV)</h3>
+      <ol>
+        <li>Abrí <strong>Google Play Store</strong> en tu Smart TV.</li>
+        <li>Descargá la app <strong>"Downloader by AFTV News"</strong>.</li>
+        <li>
+          Abrí Downloader y escribí:
+          <strong>kutt.it/femon</strong> o código <strong>8332301</strong>
+        </li>
+        <li>Presioná <strong>OK</strong> para iniciar la descarga e instalar.</li>
+      </ol>
+    </div>
+    <div class="step">
+      <h3>2️⃣ Instalación en Celular o TV Box</h3>
+      <ol>
+        <li>Abrí <strong>Google Chrome</strong> en tu dispositivo.</li>
+        <li>
+          Ingresá:
+          <a href="https://kutt.it/femon" target="_blank">kutt.it/femon</a>
+        </li>
+        <li>Descargá e instalá el archivo.</li>
+      </ol>
+    </div>
+
+    <div class="step">
+      <h3>3️⃣ Activación y Prueba Gratis</h3>
+      <ol>
+        <li>Al abrir la app, te pedirá <strong>Usuario</strong> y <strong>Contraseña</strong>.</li>
+        <li>Solicitá tus datos con el formulario o por WhatsApp.</li>
+        <li>Recibirás acceso para probar el servicio por <strong>6 horas</strong>.</li>
+      </ol>
+    </div>
+
+    <!-- Precios -->
+    <h2>💰 Planes y Precios</h2>
+    <div class="pricing">
+      <div class="card">
+        <h3>1 Mes</h3>
+        <div class="price">$13.000</div>
+      </div>
+      <div class="card">
+        <h3>2 Meses</h3>
+        <div class="price">$25.000</div>
+        <div class="discount">ahorrás $1.000</div>
+      </div>
+      <div class="card">
+        <h3>3 Meses</h3>
+        <div class="price">$36.000</div>
+        <div class="discount">ahorrás $3.000</div>
+      </div>
+      <div class="card">
+        <h3>6 Meses</h3>
+        <div class="price">$65.000</div>
+        <div class="discount">ahorrás $13.000</div>
+      </div>
+      <div class="card">
+        <h3>12 Meses</h3>
+        <div class="price">$110.000</div>
+        <div class="discount">ahorrás $46.000</div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    document.getElementById("demoForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      let name = document.getElementById("name").value;
+      let device = document.getElementById("device").value;
+
+      let message = `Hola, soy ${name}. Quiero solicitar una demo gratis de 6 horas en mi ${device}.`;
+      let url = `https://wa.me/5493774444247?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    });
+  </script>
+</body>
+</html>
